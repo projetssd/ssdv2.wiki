@@ -38,6 +38,7 @@ manage_account_yml cle " "
 Par exemple
 ```
 manage_account_yml user.domain " "
+```
 
 ## Obtenir la valeur d'une clé
 
