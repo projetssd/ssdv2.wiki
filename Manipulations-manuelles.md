@@ -69,3 +69,9 @@ domain: mondomaine.com group: null groupid: 1001 htpwd: seed:xxxxxxxxxxxxxx mail
 ```
 launch_service nomduservice
 ```
+# Quitter l'environnement de manipulation
+
+Lancer la commande
+```
+deactivate
+```
