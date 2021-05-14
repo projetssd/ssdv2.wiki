@@ -64,10 +64,14 @@ va retourner
 domain: mondomaine.com group: null groupid: 1001 htpwd: seed:xxxxxxxxxxxxxx mail: moi@mondomaine.com name: seed pass: xxxxxxxxxxxxxx userid: 1001
 ```
 
-# Lancer une application hors menu
+# Installer/Lancer une application sans passer par le menu
 
 ```
 launch_service nomduservice
+```
+# Désinstaller une application sans passer par le menu
+```
+suppression_appli nomduservice
 ```
 # Quitter l'environnement de manipulation
 
