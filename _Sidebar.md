@@ -34,6 +34,7 @@
 * [Traktarr](https://github.com/laster13/patxav/wiki/Traktarr)
 * [Filebot](https://github.com/laster13/patxav/wiki/Filebot)
 * [Traefik](https://github.com/laster13/patxav/wiki/Traefik)
+* [Trakt et Kitana](https://github.com/laster13/patxav/wiki/Trakt.tv-et-Kitana)
 
 
 
