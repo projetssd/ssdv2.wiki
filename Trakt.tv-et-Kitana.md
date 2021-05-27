@@ -30,7 +30,7 @@ cp -r Plex-Trakt-Scrobbler-*/Trakttv.bundle "/opt/seedbox/docker/USER/plex/confi
 
 Changement des droits : 
 ````
-cd "/opt/seedbox/docker/kesurof/plex/config/Library/Application Support/Plex Media Server/Plug-ins/"
+cd "/opt/seedbox/docker/USER/plex/config/Library/Application Support/Plex Media Server/Plug-ins/"
 ````
 ````
 chown -R 1000:1000 Trakttv.bundle && chmod -R 775 Trakttv.bundle
