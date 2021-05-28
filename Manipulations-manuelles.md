@@ -8,6 +8,12 @@ source profile.sh
 
 Après cela, vous devriez voir (venv) devant l'invite de commande.
 
+
+# Afficher dans le shell tout le contenu du account.yml
+```
+get_from_account_yml
+```
+
 # Manipuler le account.yml
 
 Les clés sont séparées par des points. Par exemple
