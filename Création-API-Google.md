@@ -10,7 +10,7 @@ Si vous en avez plusieurs, connectez-vous alors en fenêtre de navigation privé
 * ### Cliquez sur Créer un projet
 ![creer_un_projet](https://user-images.githubusercontent.com/64525827/119948392-14839000-bf99-11eb-96a0-c7509bde74e9.png)  
 <br><br>
-* ### Entrer le nom du projet sharedrive puis cliquer sur Créer  
+* ### Entrer le nom du projet ``sharedrive`` puis cliquer sur Créer  
 ![creation_projet](https://user-images.githubusercontent.com/64525827/119948566-3f6de400-bf99-11eb-8ddf-ce61d54a76b4.png)  
 <br><br>
 * ### Dans la notification en haut à droite, cliquer sur "sélectionner un projet"  
@@ -38,9 +38,9 @@ puis sélectionner "externe" et Créer
 ![externe](https://user-images.githubusercontent.com/64525827/119951092-dc318100-bf9b-11eb-8fb2-79b59052fecf.png)
 <br><br>
 Dans la nouvelle fenêtre, remplissez les champs : 
-* Nom de l'application => identique au nom du projet
-* Adresse e-mail d'assistance utilisateur => sélectionner celle du compte google
-* Coordonnées du développeur (Adresse email) => Entrer votre email  
+* Nom de l'application => ``identique au nom du projet``
+* Adresse e-mail d'assistance utilisateur => ``sélectionner celle du compte google``
+* Coordonnées du développeur (Adresse email) => ``Entrer votre email``  
 
 ### Sur chaque étapes, cliqurer en bas sur enregistrer  
 ![etapes](https://user-images.githubusercontent.com/64525827/119951704-8a3d2b00-bf9c-11eb-9632-8c3698a45e5d.png)
@@ -49,15 +49,16 @@ Une fois terminé, cliquer à nouveau sur "Identifiants" sur la gauche de l'écr
 Puis :
 * Créer des identifiants
 * ID client OAuth
-* Type d'application  => Application de bureau
-* Nom => identique au nom du projet  
+* Type d'application  => ``Application de bureau``
+* Nom => ``identique au nom du projet``  
 ![noms](https://user-images.githubusercontent.com/64525827/119952103-ef911c00-bf9c-11eb-8303-9b3a6c7f95cf.png)  
 <br><br>
 
 
-### Vous aurez besoin par la suite de ces identifiants pour créer votre Rclone.  
-![identifians_ok](https://user-images.githubusercontent.com/64525827/119952283-236c4180-bf9d-11eb-9937-86ca1d319f1c.png)
-<br><br>
+* ### Copier sur un bloc note le CLIENT ID et le CLIENT SECRET  
+![google-apps-script-api-client-id-et-secret](https://user-images.githubusercontent.com/64525827/105181463-1ee5d700-5b2c-11eb-85b1-55a14668ea34.jpeg)
+
+### Vous aurez besoin par la suite de ces identifiants.  
 
 
 Si vous avez fermer la fenêtre avec vos identifiants, vous pouvez les retrouver dans la rubrique identifiant de projet drive. [Dashboard API](https://href.li/?https://console.developers.google.com).  
