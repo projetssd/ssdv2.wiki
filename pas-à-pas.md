@@ -77,7 +77,7 @@ TASK [Install common packages] *************************************************
 Coller le rclone, puis retour à la ligne et taper STOP puis à nouveau ENTRER pour valider.  
 
 ### CHOIX 2 -> Création rclone.conf
-Vous aurez besoin de votre id client ([Projet API Google](https://github.com/laster13/patxav/wiki/Cr%C3%A9ation-API-Google)) ainsi que du mot de passe pour validation  
+Vous aurez besoin de votre id client ([Projet API Google](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-API-Google)) ainsi que du mot de passe pour validation  
 * Choix du Gdrive disponible
 * Choisir le stockage principal: taper le n° correspondant  
 
