@@ -1,54 +1,39 @@
 ## on commence !!!
 > Vous avez suivi les Prérequis alors on passe à l'installation du script qui installera toutes les dépendances (y compris docker).
 
-### Installation obligatoirement en root et pas en user  
-* personnalisation de votre mot de passe
-```
-passwd
-```
-entrer votre mot de passe actuel, puis le nouveau et confirmer
+### il faut un user NON root, qui ait les droits de faire du sudo
 
+Sur debian, il faut commencer par installer sudo
+``` 
+apt-get update
+apt install -y sudo
 ```
-sudo passwd root
-```
-Entrer un nouveau mot de passe pour root  
 
+Si vous n'avez que root :
+``` 
+adduser seed # changez "seed" par le user que vous voulez, et répondez aux questions
+usermod -aG sudo seed # changez "seed" par le user que vous voulez
 ```
-su root
-```
-puis saisissez votre mot de passe.
+Une fois que tout ça est fait, déconnectez vous de votre session root, et reconnectez vous avec le user qui vient d'être créé
 
-### Modifier le fichier de configuration sshd_config afin d’autoriser l’accès root via SSH.  
-Saisissez la commande :
-
-```
-nano /etc/ssh/sshd_config
-```
-Naviguez dans le fichier jusqu'à la dernière ligne et ajouter :  
-```
-PermitRootLogin yes
-```
-puis enregistrer et quitter.
-
-> Afin que les modifications soient prises en compte, il faut redémarrer le service SSH.  
-La commande est la suivante :
-```
-/etc/init.d/ssh restart
-```
-> Déconnectez vous de votre ssh et connectez vous directement en root
+Ensuite
 
 ## Installation du script
 ### Mise à jour des paquets :
 ```
-apt update && apt upgrade -y
+sudo apt-get update && sudo apt upgrade -y
 ```
 ### Installation de Git :
 ```
-apt install git -y
+sudo apt install -y git
 ```
 ### Clonage du script :
 ```
-git clone https://github.com/laster13/patxav.git /opt/seedbox-compose
+sudo git clone https://github.com/projetssd/ssdv2.git /opt/seedbox-compose
+```
+### Changement des droits
+```
+sudo chown -R ${USER}: /opt/seedbox-compose
 ```
 Pour lancer le script :
 ```
@@ -92,7 +77,7 @@ TASK [Install common packages] *************************************************
 Coller le rclone, puis retour à la ligne et taper STOP puis à nouveau ENTRER pour valider.  
 
 ### CHOIX 2 -> Création rclone.conf
-Vous aurez besoin de votre id client ([Projet API Google](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-API-Google)) ainsi que du mot de passe pour validation  
+Vous aurez besoin de votre id client ([Projet API Google](https://github.com/laster13/patxav/wiki/Cr%C3%A9ation-API-Google)) ainsi que du mot de passe pour validation  
 * Choix du Gdrive disponible
 * Choisir le stockage principal: taper le n° correspondant  
 
