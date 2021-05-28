@@ -52,6 +52,15 @@ Alors déconnexion puis Reconnexion et on continue avec la même commande
 cd /opt/seedbox-compose && ./seedbox.sh
 ```
 
+### INFORMATIONS UTILISATEURS
+il suffit de répondre aux questions  
+
+### Installation de cloudflare 
+* Souhaitez vous utiliser les DNS Cloudflare ? (o/n - default n) : o
+recommandation ``oui`` afin de mettre à jour les sous-domaines automatiquement  
+
+* Votre Email Cloudflare: ``mail du compte cloudflare``
+* Votre API Cloudflare: ``API globale``
 
 ### Le premier choix à faire : installation local ou Gdrive
 * Installation Seedbox Classique = Stockage uniquement sur la capacité de votre disque dur
@@ -78,6 +87,14 @@ TASK [Install common packages] *************************************************
 * Souhaiter vous utiliser les DNS CLoudflare ? o/n si oui ->
 * Taper votre adresse email Cloudflare
 * Taper ensuite votre clé API Cloudflare  
+
+### Google OAuth2 avec Traefik – Secure SSO pour les services Docker
+* Souhaitez vous sécuriser vos Applis avec Google OAuth2 ? (o/n - default n) : n
+* Dans un premier temps répondez ``n`` nous reviendrons dessus plus tard
+
+## Fin de la création du fichier account.yml
+
+
 
 ### Gestion du rclone.conf
 > vous avez 3 possibilités :
