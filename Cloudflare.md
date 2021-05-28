@@ -63,9 +63,11 @@ Maintenant il va falloir patienter un peu que la propagation des DNS se fassent 
 
 - Rendez-vous sur votre compte Clouflare et cliquez sur ``Aperçu`` sur le côté gauche de l'écran.
 
-- Accéder à la demande de jeton d'API
+- En bas sur la droite ``Obtenir votre jeton d’API``
 
-- Afficher votre jeton d'API Global
+- Puis l'onglet ``jeton API``
+
+- Cliquer sur ``affichage``en face de la ligne ``Global API Key``
 
 - Récupérez votre jeton et **gardez le pour l'installation du script**
 
