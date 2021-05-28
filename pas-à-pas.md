@@ -40,6 +40,19 @@ Pour lancer le script :
 cd /opt/seedbox-compose && ./seedbox.sh
 ```
 
+### Vous aurez ce message : 
+```
+IMPORTANT !
+===================================================
+Votre utilisateur n'était pas dans le groupe docker
+Il a été ajouté, mais vous devez vous déconnecter/reconnecter pour que la suite du process puisse fonctionner
+```
+Alors déconnexion puis Reconnexion et on continue avec la même commande
+```
+cd /opt/seedbox-compose && ./seedbox.sh
+```
+
+
 ### Le premier choix à faire : installation local ou Gdrive
 * Installation Seedbox Classique = Stockage uniquement sur la capacité de votre disque dur
 * Installation Seedbox Rclone = Stockage sur le cloud
