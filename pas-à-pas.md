@@ -117,8 +117,8 @@ Vous aurez besoin de votre id client ([Projet API Google](https://github.com/pro
 
 ### Choisir le remote principal :
 
-   1) Share Drive
-   2) Gdrive
+   1) Share Drive 
+   2) Gdrive 
 
 * Votre choix: 1
 Nous vous conseillons l'utilisation de Sharedrive  
@@ -128,26 +128,34 @@ Nous vous conseillons l'utilisation de Sharedrive
 * Avec la barre d'espace sélectionner les dossiers à créer
 * Tabulation, puis taper entrer sur le bouton OK  
 
-### Installation Unionfs-Fuse
-* Taper ENTRER pour utiliser le choix par défaut (mergerfs)
-* Jusqu'au message -->APPUYER SUR ENTREE POUR CONTINUER<--  
+# Vous avez réussi l'installation du script ``BRAVO``
 
-### Gestion des Applications
-Sélection des applications à installer:  
+
+### Commençon par installer une application (ou deux)
+* Entrez le chiffre 1) Ajout/ Suppression d'Applis
+* Ajout d'applications (naviguer avec les flêches et tabulation)
+* Vous pouvez selectionner plusieurs applications 
+> Sélection des applications à installer:  
 Appuyer sur le barre espace pour sélectionner les applications, puis tabulation et taper ENTRER sur `OK`  
+* une fois toutes les apps sélectionner, aller sur OK
 
-### Choix des l'outils des gestion cLoud :
-* Cloudplow
-* Crop
-* Autoscan
-* Plex_Autoscan
-> Nous vous conseillons --> Cloudplow et Plex_Autoscan
+### Personnaliser les sous domaines: (o/N) ? N
+Dans un premier temps je vous conseille de conserver les sous-domaines par défaut
 
-Si vous avez choisis l'installation de Crop et que vous utilisé un Teamdrive (sharedrive)
-* Taper le N° correspondant à votre stockage principal
-* Puis Taper le N° de votre Backup (si cela vous est demandé)  
 
-### INFORMATION SEEDBOX INSTALL
-Récapitulatif de vos identifiants et des apps  
+### Retour à l'accueil 
+* pour sortir d'ici, il faut faire CTRL c
 
-FIN 👍
+### Désormais vous pouvez lancer le menu en faisant 
+```
+cd /opt/seedbox-compose && ./seedbox.sh
+```
+
+### Première chose à faire l'installation de cloudplow et Plex_Autoscan
+* choix 2 puis choix 4
+* Ensuite lancer l'installation de Plex_Autoscan
+* et ensuite celle de cloudplow
+
+
+
+# FIN 👍
