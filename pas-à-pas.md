@@ -68,12 +68,6 @@ recommandation ``oui`` afin de mettre à jour les sous-domaines automatiquement
 
 ## Fin de la création du fichier account.yml
 
-### Le premier choix à faire : installation local ou Gdrive
-* Installation Seedbox Classique = Stockage uniquement sur la capacité de votre disque dur
-* Installation Seedbox Rclone = Stockage sur le cloud
-* Restauration Seedbox = Restauration à partir du BACKUP
- 
-
 Lors de l'installation du script celui-ci prendra du temps et restera un moment sur
 
 ```
@@ -81,6 +75,24 @@ TASK [Add Debian repositories] *************************************************
 TASK [Install common packages] ***************************************************************
 ```
 > Ne vous inquiétez pas, laissez faire car cela prendra plus ou moins du temps en fonction de la puissance de votre serveur et vous verrez le script redémarrer au bout d'un moment.
+
+
+### Installation de Traefik
+* Souhaitez vous personnaliser le sous domaine? (o/n): ``n``
+* Choix de Authentification pour traefik [ Enter ] 1 => basique | 2 => oauth | 3 => authelia: ``1``
+Pour le moment, il faut choisir ``basique``plus tard vous pourrez installer Oauth Google ou Authlia
+
+### Les composants sont maintenants tous installés/réglés, poursuite de l'installation
+* Appuyez sur entrée pour continuer, ou ctrl+c pour sortir
+
+
+# Vous avez réussi à atteindre l'accueil du script ``BRAVO``
+
+
+### Le premier choix à faire : installation local ou Gdrive
+* Installation Seedbox Classique = Stockage uniquement sur la capacité de votre disque dur
+* Installation Seedbox Rclone = Stockage sur le cloud
+* Restauration Seedbox = Restauration à partir du BACKUP
 
 ### INFORMATIONS UTILISATEURS :  
 * Création d'un groupe pour la seedbox (le nom que va avoir votre seedbox)
