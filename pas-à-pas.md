@@ -94,18 +94,6 @@ Pour le moment, il faut choisir ``basique``plus tard vous pourrez installer Oaut
 * Installation Seedbox Rclone = Stockage sur le cloud
 * Restauration Seedbox = Restauration à partir du BACKUP
 
-### INFORMATIONS UTILISATEURS :  
-* Création d'un groupe pour la seedbox (le nom que va avoir votre seedbox)
-* Taper le nom d'administrateur de la seedbox
-* Taper votre mot de passe
-* Taper votre adresse email
-* Taper votre nom de domaine  
-
-### Gestion des DNS
-* Souhaiter vous utiliser les DNS CLoudflare ? o/n si oui ->
-* Taper votre adresse email Cloudflare
-* Taper ensuite votre clé API Cloudflare  
-
 ### Gestion du rclone.conf
 > vous avez 3 possibilités :
 
@@ -118,8 +106,23 @@ Coller le rclone, puis retour à la ligne et taper STOP puis à nouveau ENTRER p
 
 ### CHOIX 2 -> Création rclone.conf
 Vous aurez besoin de votre id client ([Projet API Google](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-API-Google)) ainsi que du mot de passe pour validation  
-* Choix du Gdrive disponible
-* Choisir le stockage principal: taper le n° correspondant  
+* Coller le Client ID | Appuyer sur [Enter]: ``7696981ha5f.apps.googleusercontent.com``
+* Coller le Secret ID | Appuyer sur [Enter]: ``qZOsmrKClz``
+* Quel nom souhaitez vous donner à votre Share Drive | Appuyer sur [Enter]? ``sharedrive``
+* Copier/Coller l'url dans votre navigateur (vous devez être connecté avec le compte Workspace) autoriser la connexion
+* Coller le Token | Appuyer sur [Enter]: ``Copier/ Coller le code du navigateur`` 
+* Taper votre Password au choix | Appuyer [ENTER]: ``libre à vous`` (vous n'avez pas besoin de le mémoriser)
+* Taper SALT Password | Appuyer [ENTER]: ``taper un autre mot de passe`` (vous n'avez pas besoin de le mémoriser)
+* Copiez et collez à nouveau l'URL dans le navigateur! Assurez-vous d'utiliser et de vous connecter avec le bon compte Google!
+
+### Choisir le remote principal :
+
+   1) Share Drive
+   2) Gdrive
+
+* Votre choix: 1
+Nous vous conseillons l'utilisation de Sharedrive  
+
 
 ### Médias à ajouter :  
 * Avec la barre d'espace sélectionner les dossiers à créer
