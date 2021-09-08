@@ -89,8 +89,35 @@ Vous obtenez à nouveau votre **V** vert sacré ;)
 
 ![1575-187-max](https://user-images.githubusercontent.com/64525827/105355841-f4128600-5bf2-11eb-97c6-80a48fb09b02.jpg)
 
+Pour l'alerte: 
+> Votre installation n’a pas de préfixe de région par défaut. C’est nécessaire pour valider les numéros de téléphone dans les paramètres du profil sans code pays. Pour autoriser les numéros sans code pays, veuillez ajouter "default_phone_region" avec le code ISO 3166-1 respectif de la région dans votre fichier de configuration.
 
+Il faut modifier le fichier config.php :
+``` 
+nano /opt/seedbox/docker/TON_USER/nextcloud/conf/www/nextcloud/config/config.php
+``` 
+ajouter à la derniere ligne 
+``` 
+'default_phoneregion' => 'FR',
+``` 
+exemple:
+``` 
+  'dbhost' => 'XXX',
+  'dbport' => '',
+  'dbtableprefix' => 'oc',
+  'mysql.utf8mb4' => true,
+  'dbuser' => 'XXX',
+  'dbpassword' => 'XXX',
+  'installed' => true,
+  'default_phone_region' => 'FR',
+``` 
+Sauver le fchier édité.
 
+On relance Nextcloud et sa base de données en faisant:
+
+``` 
+docker restart nextcloud db-nextcloud
+``` 
 
 ### Ajouter un mode sombre à Nextcloud
 
