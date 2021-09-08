@@ -50,7 +50,7 @@ Tout dépend évidemment de la façon dont vous allez configurer votre dashboard
 
 ![](https://user-images.githubusercontent.com/16184466/53615856-35cc5a80-3b9d-11e9-8428-1f2ae05da2c9.png)
 
-C'est une présentation classique d'Organizr. Il est possible d'inclure Grafana à la homepage. C'est [le sujet de ce tutoriel](/Varken-Grafana-Influxdb).
+C'est une présentation classique d'Organizr. Il est possible d'inclure Grafana à la homepage. C'est [le sujet de ce tutoriel](Varken-Grafana-Influxdb).
 
 Vous obtiendrez alors un mélange d'Organizr & Grafana:
 
@@ -353,6 +353,6 @@ Votre Homepage affiche maintenant les requêtes Ombi:
 
 
 ***
-> ### Pour aller encore plus loin avec Oganizr, suivez ce tuto [Varken-Grafana-Influxdb](/Varken-Grafana-Influxdb)
+> ### Pour aller encore plus loin avec Oganizr, suivez ce tuto [Varken-Grafana-Influxdb](Varken-Grafana-Influxdb)
 
 ***
