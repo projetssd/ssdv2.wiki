@@ -4,7 +4,7 @@
 
 | Applications Seedbox                                                      | Autres Applications |
 |---------------------------------------------------------------------------|---------------------|
-| [Authelia](/Authelia)              | Bookstack           |
+| [Authelia](https://github.com/laster13/patxav/wiki/Authelia)              | Bookstack           |
 | Bazar                                                                     | Bitwarden           |
 | Deluge                                                                    | Calibre             |
 | Emby                                                                      | Calibreweb          |
@@ -16,19 +16,19 @@
 |                                                                           | Filebrowser         |
 | Medusa                                                                    | Filerun             |
 | Netdata                                                                   | Firefox             |
-| [Nextcloud](/Nextcloud)            | Jitsi               |
+| [Nextcloud](https://github.com/laster13/patxav/wiki/Nextcloud)            | Jitsi               |
 | NZBHydra                                                                  | Kitana              |
-| [Ombi](/Ombi)                      | Komga               |
-| [Organizr](/Organizr)              | Logarr              |
-| [Plex](/Plex)                      | Mattermost          |
+| [Ombi](https://github.com/laster13/patxav/wiki/Ombi)                      | Komga               |
+| [Organizr](https://github.com/laster13/patxav/wiki/Organizr)              | Logarr              |
+| [Plex](https://github.com/laster13/patxav/wiki/Plex)                      | Mattermost          |
 | Portainer                                                                 | Mediawiki           |
-| [Radarr](/Sonarr---Radarr)         | Mellow              |
+| [Radarr](https://github.com/laster13/patxav/wiki/Sonarr---Radarr)         | Mellow              |
 | Readarr                                                                   | Minecraft           |
 | Rtorrentvpn                                                               | Mkvtoolnix          |
-| [Rutorrent](/Rutorrent)            | Monitorr            |
+| [Rutorrent](https://github.com/laster13/patxav/wiki/Rutorrent)            | Monitorr            |
 | Sabnzbd                                                                   | Ntopng              |
 | Sensorr                                                                   | Nowshowing          |
-| [Sonarr](/Sonarr---Radarr)         | Openvpn             |
+| [Sonarr](https://github.com/laster13/patxav/wiki/Sonarr---Radarr)         | Openvpn             |
 | Tautulli                                                                  | Piwigo              |
 | Transmission                                                              | Pydio               |
 | Sickchill                                                                 | Pyload              |
