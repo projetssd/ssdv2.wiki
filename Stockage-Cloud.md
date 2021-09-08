@@ -4,7 +4,7 @@
 Google Drive ou Sharedrive est compatible.
 
 Il est conseillé de ne pas utiliser de compte éducatif ou de compte acheté sur le marché gris.
-[Guide des Offres Google cloud](https://github.com/laster13/patxav/wiki/Les-offres-Cloud-Google)
+[Guide des Offres Google cloud](/Les-offres-Cloud-Google)
 
 Dans les étapes suivantes, je vais vous guider pour créer un projet API Drive.  
 * cela va permettre d'avoir accès à la création du Sharedrive

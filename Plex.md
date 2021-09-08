@@ -1,5 +1,5 @@
 ## Dans le cas ou vous utilisez le stockage Gdrive ou Sharedrive. 
-> Il faut indiquer le chemin suivant pour vos bibliothèques afin de pouvoir utiliser ensuite [Plex_Autoscan](https://github.com/laster13/patxav/wiki/Plex-Autoscan)
+> Il faut indiquer le chemin suivant pour vos bibliothèques afin de pouvoir utiliser ensuite [Plex_Autoscan](/Plex-Autoscan)
 
 <img width="721" alt="plex dossier data" src="https://user-images.githubusercontent.com/64525827/105615683-c1bf7f00-5dd2-11eb-8570-3a899bae1654.png">
 
