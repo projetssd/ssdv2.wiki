@@ -29,3 +29,9 @@ N'oubliez pas de cliquer sur "test" en bas de page et de sauvegarder votre confi
 Config - search providers - configure custom torznab providers
 
 ![](https://zupimages.net/up/21/36/5nrr.png)
+
+## config - post precessing
+
+![](https://zupimages.net/up/21/36/wrzg.png)
+
+![](https://zupimages.net/up/21/36/1jju.png)
