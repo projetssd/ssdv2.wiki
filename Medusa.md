@@ -1,4 +1,31 @@
+## Attention
+
+Tous les exemples ci dessous sont faits avec le user seed. Merci d'adapter à votre configuration
+
 ## Prerequis
 
-Il faut activer les autotools dans rutorrent
-![](https://zupimages.net/viewer.php?id=21/36/qazd.png)
+Il faut activer les autotools dans rutorrent (ou l'équivalent dans qbittorrent)
+
+![](https://zupimages.net/up/21/36/qazd.png)
+
+## Config - Général
+
+Mettre le root directory comme suit 
+
+![](https://zupimages.net/up/21/36/mjwj.png)
+
+## Config - Search settings
+
+Exemple pour qbittorrent :
+
+![](https://zupimages.net/up/21/36/ypml.png)
+
+Pour rutorrent, l'url est https://rutorrent:8080/rutorrent/plugins/httprpc/action.php
+
+N'oubliez pas de cliquer sur "test" en bas de page et de sauvegarder votre configuration
+
+## Ajout de trackers via jackett (conseillé)
+
+Config - search providers - configure custom torznab providers
+
+![](https://zupimages.net/up/21/36/5nrr.png)
