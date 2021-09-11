@@ -18,7 +18,7 @@ Mettre le root directory comme suit
 
 Exemple pour qbittorrent :
 
-![](https://zupimages.net/up/21/36/ypml.png)
+![](https://i.postimg.cc/vBtHn563/Config-Episode-Search-Medusa.png)
 
 Pour rutorrent, l'url est https://rutorrent:8080/rutorrent/plugins/httprpc/action.php
 
