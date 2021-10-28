@@ -10,7 +10,7 @@ Si vous en avez plusieurs, connectez-vous alors en fenêtre de navigation privé
 * ### Cliquez sur Créer un projet
 ![creer_un_projet](https://user-images.githubusercontent.com/64525827/119948392-14839000-bf99-11eb-96a0-c7509bde74e9.png)  
 <br><br>
-* ### Entrer le nom du projet ``sharedrive`` puis cliquer sur Créer  
+* ### Entrer le nom du projet ``teamdrive`` puis cliquer sur Créer  
 ![creation_projet](https://user-images.githubusercontent.com/64525827/119948566-3f6de400-bf99-11eb-8ddf-ce61d54a76b4.png)  
 <br><br>
 * ### Dans la notification en haut à droite, cliquer sur "sélectionner un projet"  
