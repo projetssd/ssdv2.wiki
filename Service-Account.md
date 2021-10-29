@@ -8,7 +8,7 @@ Rendez vous à l'adresse suivante et **connecté vous avec votre Gsuite** : [gro
 
 puis dans la nouvelle fenêtre :
 - choisir le nom du groupe
-- définir un préfixe d'email et ``sélectionner @googlegroups.com``
+- définir un préfixe d'email et ``sélectionner @mondomaine.tld``
 - suivant puis suivant et enfin ``Créer un groupe``
 
 <img width="542" alt="groupsgoogle" src="https://user-images.githubusercontent.com/64525827/95431227-26062200-094d-11eb-80eb-cc0226b4891a.png" style="max-width:100%;">
