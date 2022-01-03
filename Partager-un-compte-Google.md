@@ -59,7 +59,7 @@ Le propriétaire doit créer un répertoire dans son google drive, via l'interfa
 
 ## Création d'un remote pour le locataire
 
-Le locataire doit créer un nouveau remonte sur son rclone, de type "crypt", et donc la source sera "seedbox:/locataire" (penser à adapter le nom !)
+Le locataire doit créer un nouveau remonte sur son rclone, de type "crypt", et donc la source sera "seedbox_proprio:/locataire" (penser à adapter le nom !)
 Le locataire choisit ses clés de chiffrement et ne les communique pas au propriétaire !
 
 Dans notre exemple, le remote s'appelera seedbox_locataire_crypt
