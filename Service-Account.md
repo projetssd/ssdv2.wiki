@@ -50,3 +50,7 @@ Rendez vous à l’adresse suivante https://groups.google.com/my-groups
 Dans la fenêtre qui s’ouvre coller les 100 premieres adresse email présente dans le fichier allmembers.csv
 
 et cliquer sur “Ajouter des membres”
+
+## Cas d'un shared drive
+
+Si vous utiliser un shared drive, il faut aller sur l'interface de google drive, faire un clic droit sur le shared drive, et aller dans "membres". De là, il faudra ajouter le groupe créé dans les membres du shared drive, sinon les uploads ne vont pas marcher
