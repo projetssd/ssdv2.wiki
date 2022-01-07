@@ -14,7 +14,7 @@
 | Jellyfin                                                                  | Dozzle                  |
 | Lidarr                                                                    | Duplicati               |
 |                                                                           | Filebrowser             |
-| Medusa                                                                    | Filerun                 |
+| Medusa                                                                    | [Filerun](../wiki/Filerun)                 |
 | Netdata                                                                   | Firefox                 |
 | [Nextcloud](../wiki/Nextcloud)                                                 | Jitsi                   |
 | NZBHydra                                                                  | Kitana                  |
