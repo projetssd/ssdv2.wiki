@@ -41,4 +41,4 @@
 |                                                                           | Wetty                   |
 |                                                                           | Wordpress               |
 |                                                                           | Gitlab                  |
-|                                                                           | [Vikunja](../vikunja)   |
+|                                                                           | [Vikunja](../Vikunja)   |
