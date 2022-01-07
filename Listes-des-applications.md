@@ -4,7 +4,7 @@
 
 | Applications Seedbox                                                      | Autres Applications     |
 |---------------------------------------------------------------------------|-------------------------|
-| [Authelia](../Authelia)                                                   | Bookstack               |
+| [Authelia](../wiki/Authelia)                                                   | Bookstack               |
 | Bazar                                                                     | Bitwarden               |
 | Deluge                                                                    | Calibre                 |
 | Emby                                                                      | Calibreweb              |
@@ -16,19 +16,19 @@
 |                                                                           | Filebrowser             |
 | Medusa                                                                    | Filerun                 |
 | Netdata                                                                   | Firefox                 |
-| [Nextcloud](../Nextcloud)                                                 | Jitsi                   |
+| [Nextcloud](../wiki/Nextcloud)                                                 | Jitsi                   |
 | NZBHydra                                                                  | Kitana                  |
-| [Ombi](../Ombi)                                                           | Komga                   |
-| [Organizr](../Organizr)                                                   | Logarr                  |
+| [Ombi](../wiki/Ombi)                                                           | Komga                   |
+| [Organizr](../wiki/Organizr)                                                   | Logarr                  |
 | [Plex](Plex)                                                              | Mattermost              |
 | Portainer                                                                 | Mediawiki               |
-| [Radarr](../Sonarr---Radarr)                                              | Mellow                  |
+| [Radarr](../wiki/Sonarr---Radarr)                                              | Mellow                  |
 | Readarr                                                                   | Minecraft               |
 | Rtorrentvpn                                                               | Mkvtoolnix              |
-| [Rutorrent](../Rutorrent)                                                 | Monitorr                |
+| [Rutorrent](../wiki/Rutorrent)                                                 | Monitorr                |
 | Sabnzbd                                                                   | Ntopng                  |
 | Sensorr                                                                   | Nowshowing              |
-| [Sonarr](../Sonarr---Radarr)                                              | Openvpn                 |
+| [Sonarr](../wiki/Sonarr---Radarr)                                              | Openvpn                 |
 | Tautulli                                                                  | Piwigo                  |
 | Transmission                                                              | Pydio                   |
 | Sickchill                                                                 | Pyload                  |
@@ -41,4 +41,4 @@
 |                                                                           | Wetty                   |
 |                                                                           | Wordpress               |
 |                                                                           | Gitlab                  |
-|                                                                           | [Vikunja](../Vikunja)   |
+|                                                                           | [Vikunja](../wiki/Vikunja)   |
