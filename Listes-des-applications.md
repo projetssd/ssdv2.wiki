@@ -41,3 +41,4 @@
 |                                                                           | Wetty               |
 |                                                                           | Wordpress           |
 |                                                                           | Gitlab              |
+|                                                                           | [Vikunja] (vikunja) |
