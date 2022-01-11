@@ -11,6 +11,9 @@
 * [Pas à pas](https://github.com/projetssd/ssdv2/wiki/pas-%C3%A0-pas)
 * [Installation @home](https://github.com/projetssd/ssdv2/wiki/Installation-@home)
 
+## Le menu
+
+* [Liste des applications](https://github.com/projetssd/ssdv2/wiki/Listes-des-applications)
 
 
 ## Les Applications
