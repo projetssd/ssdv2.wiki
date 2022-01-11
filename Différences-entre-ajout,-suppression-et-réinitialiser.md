@@ -1,0 +1,16 @@
+# Différences entre ajout, suppression et réinitialiser
+
+## 1) Ajout application
+
+- Permet de faire une installation complète d’application
+- Permet d’appliquer les modifications faites sur le fichier .yml local (commencer par supprimer le container `docker rm -f appli`)
+
+## 2) Suppression d’application
+
+- Permet de supprimer le .yml local ainsi que les données sous `opt/seedbox/docker/${USER}` et les informations
+d’authentification et de sous domaines dans le fichier account
+
+## 3) Réinitialisation container
+
+- Permet de restaurer le fichier .yml d’origine et d’appliquer les changements
+pas de suppression des données utilisateurs ni des données contenu dans le fichier account
