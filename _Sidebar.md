@@ -13,7 +13,7 @@
 
 ## Le menu
 
-* [Différences entre ajout, suppression et réinitialiser](https://github.com/projetssd/ssdv2/wiki/Différences-entre-ajout,-suppression-et-réinitialiser)
+* [Ajouter, Supprimer, Réinitialiser](https://github.com/projetssd/ssdv2/wiki/Différences-entre-ajout,-suppression-et-réinitialiser)
 
 
 ## Les Applications
