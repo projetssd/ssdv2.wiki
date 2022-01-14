@@ -14,3 +14,11 @@ d’authentification et de sous domaines dans le fichier account
 
 - Permet de restaurer le fichier .yml d’origine et d’appliquer les changements
 pas de suppression des données utilisateurs ni des données contenu dans le fichier account
+
+## Astuces
+
+Il est possible d'utiliser des commandes rapide à la condition d'être dans le venv
+
+``suppression_appli app`` : supprimes le container et les infos dans account  
+``suppression_appli app 1`` : supprimes le container et les infos dans account ainsi que les données sous opt  
+``launch_service app`` : installation de l'application demandé  
