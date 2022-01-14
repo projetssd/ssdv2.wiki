@@ -19,6 +19,6 @@ pas de suppression des données utilisateurs ni des données contenu dans le fic
 
 Il est possible d'utiliser des commandes rapide à la condition d'être dans le venv
 
-``suppression_appli app`` : supprimes le container et les infos dans account  
-``suppression_appli app 1`` : supprimes le container et les infos dans account ainsi que les données sous opt  
+``suppression_appli app`` : supprimes le container, les infos dans account et le yml local  
+``suppression_appli app 1`` : supprimes le container, les infos dans account, le yml local ainsi que les données sous opt  
 ``launch_service app`` : installation de l'application demandé  
