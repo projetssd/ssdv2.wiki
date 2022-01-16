@@ -4,12 +4,12 @@ Par défaut il faut utiliser comme identifant (admin/adminadmin)
 
 ### Chemin d'enregistrement des fichiers
 
-source des données : /home/user/local/qbittorrent/downloads/...
+source des données : /home/USER/local/qbittorrent/downloads/...
 
 !! ATTENTION !!
 Si vous utilisez un chemin spécifique (par exemple /home/user/local/qbittorrent), il faut penser à modifier la configuration de cloudplow/crop pour que le dossier ne soit pas pris en compte pour les uploads
 
-> Depuis l'interface, il faut commencer par downloads/...
+> Depuis l'interface, il faut il faut utiliser le chemin complet `/home/USER/local/qbittorrent/downloads/...`  
 
 On va commencer par sécuriser et mettre en Français l'interface 
 
