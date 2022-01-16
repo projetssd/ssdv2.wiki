@@ -16,9 +16,9 @@ On va commencer par sécuriser et mettre en Français l'interface
 #### Language   (Outils/Option/interface web)
 ![francais](https://user-images.githubusercontent.com/64525827/107520001-33f4d980-6bb1-11eb-8690-249c3723710c.png)
 
-On peut changer ici le nom d'utilisateur et le mot de passe par défaut
+On peut changer ici le nom d'utilisateur et le mot de passe par défaut et aussi désactiver l'auth avec localhost
 #### Authentification   (Outils/Option/interface web)
-![auth](https://user-images.githubusercontent.com/64525827/107520003-348d7000-6bb1-11eb-9693-c6499659648d.png)
+<img width="662" alt="auth qbittorrent" src="https://user-images.githubusercontent.com/64525827/149655235-21ce21aa-1b30-414d-8307-01ae51514dce.png">
 
 
 #### Téléchargement   (Outils/Option/Téléchargements)
@@ -28,10 +28,10 @@ On peut changer ici le nom d'utilisateur et le mot de passe par défaut
 ## Optimisations   
 
 
-#### Gestion du cache   (Outils/Option/Avancé/Section libtorrent)
-il faut désactiver l'utilisation du cache 
+#### Réglages:   (Outils/Option/Avancé/Section libtorrent)
+il faut désactiver l'utilisation du cache ainsi que d'autres changement (comparer avec l'image)
 
-![cache](https://user-images.githubusercontent.com/64525827/107519416-8aade380-6bb0-11eb-82bb-15065cacc821.png)
+<img width="675" alt="reglage qbittorrent" src="https://user-images.githubusercontent.com/64525827/149655285-0102f79a-691d-4e9c-a213-4b9fc8a4de6c.png">
 
 
 #### Connexions  (Outils/Option/Connexion)   
