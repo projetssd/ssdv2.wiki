@@ -3,8 +3,8 @@
 * Vous aurez besoin d'un serveur dédié, disponible par exemple chez Hetzner, Kimsufi, OVH, Oneprovider, etc...
 
 ### Le script est actuellement compatible avec
-* Ubuntu Server 16.04, 18.014 et 20.04
-* Debian 9 et 10
+* Ubuntu Server 18.014 et 20.04
+* Debian 9 - 10 - 11
 
 Nous vous conseillons de ne pas utiliser de serveur VPS, vous n'aurez pas les performances suffisantes pour profiter pleinement du script.
 
