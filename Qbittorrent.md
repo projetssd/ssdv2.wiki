@@ -46,5 +46,7 @@ il faut désactiver l'utilisation du cache ainsi que d'autres changement (compar
 
 <img width="1171" alt="radarr et sonarr remote" src="https://user-images.githubusercontent.com/64525827/149655523-da7b2ce7-f9b5-400d-a334-f3d7579393e6.png">
 
+> Attention il faut adapter le chemin selon vos réglages, perso j'utilise les catégories pour déplacer à la fin le contenu dans un dossier préci, aussi je préfère indiquer le chemin complet mais ça fonctionne aussi avec `/home/$USER/local` 
+
 
 
