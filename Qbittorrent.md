@@ -42,3 +42,9 @@ il faut désactiver l'utilisation du cache ainsi que d'autres changement (compar
 
 ![priorisation](https://user-images.githubusercontent.com/64525827/107518996-f774ae00-6baf-11eb-9a90-31e456974b22.png)
 
+### Ajout de Qbittorrent dans Radarr et Sonarr (Download client - Remote Path Mappings )
+
+<img width="1171" alt="radarr et sonarr remote" src="https://user-images.githubusercontent.com/64525827/149655523-da7b2ce7-f9b5-400d-a334-f3d7579393e6.png">
+
+
+
