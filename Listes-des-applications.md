@@ -43,3 +43,4 @@
 |                                                                           | Wordpress               |
 |                                                                           | Gitlab                  |
 |                                                                           | [Vikunja](../wiki/Vikunja)   |
+|                                                                           | [watchtower](../wiki/watchtower)   |
