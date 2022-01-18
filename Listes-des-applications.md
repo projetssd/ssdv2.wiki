@@ -44,3 +44,4 @@
 |                                                                           | Gitlab                  |
 |                                                                           | [Vikunja](../wiki/Vikunja)   |
 |                                                                           | [watchtower](../wiki/watchtower)   |
+|                                                                           | [yourls](../wiki/yourls)   |
