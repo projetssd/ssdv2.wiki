@@ -33,4 +33,8 @@ Pass : `mot de passe de l'auth basic`
 Activer ce plugin dans le menu **Manage Plugins** pour avoir une url Aléatoire
 <img width="973" alt="plugin" src="https://user-images.githubusercontent.com/64525827/149911391-d6196f5b-1082-49a0-a4bb-d86a740e7cfc.png">
 
+### passer en Français 
+
+https://github.com/ozh/YOURLS-fr_FR
+
 
