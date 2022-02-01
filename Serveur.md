@@ -15,7 +15,7 @@ Votre serveur doit être vierge, n'installez aucun élément c'est le script qui
 Si vous avez plusieurs disque durs sur le serveur, nous vous conseillons de passer en RAID pour utiliser tout l'espace disponible.
 * Le serveur ne doit pas posséder de "/home" séparé au partitionnement.
 * La partition accueillant les données devant être à la racine "/".
-* Une partition pour le boot, d'une taille conseillée de 3072Mo.
+* Une partition pour le boot, d'une taille mini conseillée de 512Mo.
 
 ### Utilisateur
 
