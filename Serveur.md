@@ -17,7 +17,6 @@ Si vous avez plusieurs disque durs sur le serveur, nous vous conseillons de pass
 * La partition accueillant les données devant être à la racine "/".
 * Une partition pour le boot, d'une taille conseillée de 3072Mo.
 
-### Root
+### Utilisateur
 
-Pour le moment l'installation doit être faite en tant que `root`. 
-* pas de connexion user puis root ;)
+Pour le moment l'installation doit être faite depuis un utilisateur qui a les droits de faire du sudo. Pas de connexion directe en root ! De même il ne faut pas se connecter en root puis faire un "su - <user>" mais établir une connexion directement avec le bon user.
