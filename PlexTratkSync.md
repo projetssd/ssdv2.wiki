@@ -1,9 +1,9 @@
-You will need to create a Trakt API app if you do not already have one:
+Vous devez créer une API Trakt pour utiliser ce produit :
 
 Visit https://trakt.tv/oauth/applications/new
 
-Give it a meaningful name
+Donnez le nom que vous voulez (par exemple plextraktsync)
 
-Enter urn:ietf:wg:oauth:2.0:oob as the redirect url
+Mettez urn:ietf:wg:oauth:2.0:oob comme "redirect url"
 
-You can leave Javascript origins and the Permissions checkboxes blank
+Laissez la case "javascript origins" vide et les cases de permissions décochées
