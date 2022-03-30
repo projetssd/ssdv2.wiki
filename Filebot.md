@@ -1,3 +1,11 @@
+#### Enregistrer une licence
+
+Mettre le fichier de licence dans /opt/seedbox/docker/${USER}/.filebot/FileBot_License.psm
+
+```
+/opt/seedbox/docker/${USER}/.filebot/filebot.sh --license /opt/seedbox/docker/${USER}/.filebot/FileBot_License.psm
+```
+
 #### Astuce filebot proposée par @TEALC
 
 Comment séparer les Films 4k des autres (n'oublier pas de remplacer USER par votre pseudo)
