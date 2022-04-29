@@ -62,7 +62,7 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 - Pour **Choose a number from below**, taper le **numéro** correspondant à votre stockage puis Enter  
 
-#### taper **y** puis entrer pour valider la création du remote
+### taper **y** puis entrer pour valider la création du remote
 
 ## Création du remote crypt
 
