@@ -1,4 +1,4 @@
-## Guide de création des remotes pour utiliser l'espace de stockage Google sur votre serveur.  
+## Création des remotes pour utiliser le stockage Google sur votre serveur.  
 
 ### pré-requis :
 * ce guide est uniquement pour MacOS (autres version : Windows, Linux)  
