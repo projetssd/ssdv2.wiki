@@ -1,4 +1,5 @@
 ## Valable uniquement si vous n'utilisez pas le script automatique intégré dans SSD
+#### Mise à jour de rclone `sudo rclone selfupdate`
 
 #### Rclone est un "rsync pour le cloud". Il est utilisé pour transférer des données vers ou à partir de divers fournisseurs de stockage en ligne comme par exemple Google Drive.
 
