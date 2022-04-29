@@ -97,23 +97,16 @@ Pour le moment, il faut choisir ``basique``plus tard vous pourrez installer Oaut
 ### Gestion du rclone.conf
 > vous avez 3 possibilités :
 
-* Copier/coller un rclone.conf déjà existant
-* Création rclone.conf (recommandé)
-* rclone.conf déjà existant sur le serveur --> (/root/.config./rclone/rclone.conf  
+* Copier/coller un rclone.conf déjà existant **(fortement recommandé)**
+* ~~Création rclone.conf~~
+* ~~rclone.conf déjà existant sur le serveur~~  
 
 ### CHOIX 1 -> Copier/coller un rclone.conf déjà existant  
+
+Vous devez suivre la procédure suivante selon votre système : [Pour MacOS](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(MacOS)) | [Pour Windows](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Windows)) | [Pour Linux](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Linux))
+
 Coller le rclone, puis retour à la ligne et taper STOP puis à nouveau ENTRER pour valider.  
 
-### CHOIX 2 -> Création rclone.conf
-Vous aurez besoin de votre id client ([Projet API Google](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-API-Google)) ainsi que du mot de passe pour validation  
-* Coller le Client ID | Appuyer sur [Enter]: ``7696981ha5f.apps.googleusercontent.com``
-* Coller le Secret ID | Appuyer sur [Enter]: ``qZOsmrKClz``
-* Quel nom souhaitez vous donner à votre Share Drive | Appuyer sur [Enter]? ``sharedrive``
-* Copier/Coller l'url dans votre navigateur (vous devez être connecté avec le compte Workspace) autoriser la connexion
-* Coller le Token | Appuyer sur [Enter]: ``Copier/ Coller le code du navigateur`` 
-* Taper votre Password au choix | Appuyer [ENTER]: ``libre à vous`` (vous n'avez pas besoin de le mémoriser)
-* Taper SALT Password | Appuyer [ENTER]: ``taper un autre mot de passe`` (vous n'avez pas besoin de le mémoriser)
-* Copiez et collez à nouveau l'URL dans le navigateur! Assurez-vous d'utiliser et de vous connecter avec le bon compte Google!
 
 ### Choisir le remote principal :
 
