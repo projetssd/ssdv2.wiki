@@ -34,14 +34,11 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 ![](https://camo.githubusercontent.com/5adcee7d0845b5c309444c7dc6eb922e85b38023/68747470733a2f2f692e696d6775722e636f6d2f374e39374547612e706e67)  
 
-- Pour Type of storage, taper le chiffre correspondant au drive  
+- Pour Type of storage, taper le chiffre correspondant à Google Drive \ (drive) 
 
 ![](https://camo.githubusercontent.com/f98ce56d91e6d01b55adb954200e9d544f5fa44f/68747470733a2f2f692e696d6775722e636f6d2f435075577435752e706e67)   
 
-- Pour "Google Application Client ID", `coller le Client ID` correspondant à votre projet 'drive' et appuyer sur Enter.   disponible ici [Dashboard API](https://console.developers.google.com)
-
-<img width="1129" alt="identifiant et mot de passe" src="https://user-images.githubusercontent.com/64525827/95494655-86717f80-099e-11eb-8f1b-82bdb914a904.png">
-
+- Pour "Google Application Client ID", `coller le Client ID` correspondant à votre projet 'drive' et appuyer sur Enter.
 
 ![](https://camo.githubusercontent.com/171288697d8b609946004b2cae9221e6b29d825e/68747470733a2f2f692e696d6775722e636f6d2f353964485a71622e706e67)  
 
@@ -65,7 +62,15 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 ![](https://camo.githubusercontent.com/bd5710eb5e1f820fef07f5dc8fbc682dd314601c/68747470733a2f2f692e696d6775722e636f6d2f6b78483678314e2e706e67)  
 
-- Pour "Utiliser la configuration automatique?", Tapez n puis appuyer sur Entrée  
+- Pour "Utiliser la configuration automatique?", Tapez y puis appuyer sur Entrée  
+
+<img width="1081" alt="autoconfig" src="https://user-images.githubusercontent.com/64525827/165916281-69016e9d-835f-4032-8323-4fe2817ed34f.png">
+
+Copier la ligne **http://127.0.0.1:53682/auth?state=0vK_dA1aQDIOIryBIIGYaw** et coller dans votre session privée.  
+
+![Quickstart](https://user-images.githubusercontent.com/64525827/165916532-55dbf3f8-b23b-442c-a440-32fab590bf8f.png)
+
+cliquer sur **autoriser**
 
 
 
