@@ -9,7 +9,7 @@
 * [Un abonnement à cloud workspace](https://github.com/projetssd/ssdv2/wiki/Les-offres-Cloud-Google)
 * [DNS Cloudflare](https://github.com/projetssd/ssdv2/wiki/Cloudflare)
 * [Création API Google Drive](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-API-Google)
-* Création remote Rclone [Pour Macos](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(MacOS)) | [Pour Windows](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Windows)) [Pour linux] |(https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Linux))
+* Création remote Rclone [Pour Macos](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(MacOS)) | [Pour Windows](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Windows)) | [Pour linux] (https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Linux))
 
 ###
 
