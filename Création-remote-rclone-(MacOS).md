@@ -66,11 +66,17 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 <img width="1081" alt="autoconfig" src="https://user-images.githubusercontent.com/64525827/165916281-69016e9d-835f-4032-8323-4fe2817ed34f.png">
 
-Copier la ligne **http://127.0.0.1:53682/auth?state=0vK_dA1aQDIOIryBIIGYaw** et coller dans votre session privée.  
+- Copier la ligne **http://127.0.0.1:53682/auth?state=0vK_dA1aQDIOIryBIIGYaw** et coller dans votre session privée.  
 
 ![Quickstart](https://user-images.githubusercontent.com/64525827/165916532-55dbf3f8-b23b-442c-a440-32fab590bf8f.png)
 
-cliquer sur **autoriser**
+- cliquer sur **autoriser** puis retourner sur votre shell  
+
+- Pour "Configure this as a Shared Drive (Team Drive)?", taper y appuyer sur Entrée  
+
+<img width="463" alt="teamdrive" src="https://user-images.githubusercontent.com/64525827/165917258-092af5a8-bd1e-4e0e-8706-e109bee3603f.png">
+
+- Pour "Choose a number from below", taper le numéro correspondant à votre stockage puis Entrée  
 
 
 
