@@ -78,5 +78,53 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 - Pour "Choose a number from below", taper le numéro correspondant à votre stockage puis Entrée  
 
+#### taper y puis entrer pour valider la création du remote
+
+## Création du remote crypt
+
+- Taper n for "New remote" puis Enter 
+
+- Écrire le même nom que le remote précedent puis _crypt (exemple : teamdrive_crypt)
+
+- Taper le numéro correspondant à **Encrypt/Decrypt a remote \ (crypt)** puis entrer
+
+<img width="510" alt="remote" src="https://user-images.githubusercontent.com/64525827/165918249-9dac9604-ec2b-4f74-981c-cfd8323f2cf7.png">
+
+- vous devez taper le nom du remote puis :Medias (exemple : teamdrive:Medias)
+
+- Taper 1 puis continuer comme ci-dessous 
+
+<img width="452" alt="encrypt" src="https://user-images.githubusercontent.com/64525827/165918546-ca1aa9c4-1056-4149-982e-62ece7ee58c1.png">
+
+- Taper 1 puis continuer comme ci-dessous 
+
+<img width="557" alt="option_directory" src="https://user-images.githubusercontent.com/64525827/165918699-a875a00a-2127-4218-ab61-a9746c4068bd.png">
+
+- Pour "Option password." choisir **g**
+- Pour "Password strength in bits." choisir **128**
+
+<img width="525" alt="passowrd1" src="https://user-images.githubusercontent.com/64525827/165918864-e916b56d-c3a8-48b9-84ec-22c065b513c7.png">
+
+- Puis taper **Entrer**
+
+- Pour "Option password2." choisir **g**
+- Pour "Password strength in bits." choisir **128**
+
+<img width="490" alt="password2" src="https://user-images.githubusercontent.com/64525827/165919231-721017ba-1a2d-440f-8d2f-aaa8fe7b2612.png">
+
+- Puis taper **Entrer**
+
+- Pour "Edit advanced config?" choisir **n** puis entrer
+
+#### taper y puis entrer pour valider la création du remote puis **q** pour quitter
+
+- Taper **rclone config file** puis copier le chemin (exemple : /Users/kesurof/.config/rclone/rclone.conf)
+
+- Taper la commande suivante `cat /Users/kesurof/.config/rclone/rclone.conf` 
+
+## Copier le contenu et surtout conserver le précieusement à VIE !!!
+
+
+
 
 
