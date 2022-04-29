@@ -19,7 +19,7 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 `brew install rclone`
 
-## Nous allons commencer la création des remotes, vous devez avoir réaliser les étapes 3 et 4
+## Pour la suite, vous devez avoir réaliser les étapes 3 et 4
 
 
 
