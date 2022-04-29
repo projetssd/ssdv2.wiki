@@ -28,38 +28,23 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 - depuis votre shell, taper `rclone config` puis Enter
 - Taper **n** for **New remote** puis Enter  
 
-![](https://camo.githubusercontent.com/f2a2b49e79a564c578562da99b6b61097448d850/68747470733a2f2f692e696d6775722e636f6d2f76595a6e3953622e706e67)  
+<img width="245" alt="remote" src="https://user-images.githubusercontent.com/64525827/165921230-78874568-a36a-4747-b6d8-cc3b2e2ec650.png">
 
 - Pour **name**, Taper **teamdrive** par exemple  
 
-![](https://camo.githubusercontent.com/5adcee7d0845b5c309444c7dc6eb922e85b38023/68747470733a2f2f692e696d6775722e636f6d2f374e39374547612e706e67)  
-
 - Pour **Type of storage**, taper le **chiffre** correspondant à **Google Drive \ (drive)** 
    
+- Pour **Google Application Client ID**, **coller le Client ID** correspondant à votre projet **drive** et appuyer sur Enter.  
 
-- Pour **Google Application Client ID**, **coller le Client ID** correspondant à votre projet **drive** et appuyer sur Enter.
+- Pour **Google Application Client Secret**, **coller le Client Secret** et appuyer sur Enter.   
 
-![](https://camo.githubusercontent.com/171288697d8b609946004b2cae9221e6b29d825e/68747470733a2f2f692e696d6775722e636f6d2f353964485a71622e706e67)  
+- Appuyer sur Enter   
 
-- Pour **Google Application Client Secret**, **coller le Client Secret** et appuyer sur Enter.  
+- Pour **ID du dossier racine**, laissez **vide** et appuyez sur Enter   
 
-![](https://camo.githubusercontent.com/c31f719f9242ceaba621dcd7e52cb75ab01e6fa7/68747470733a2f2f692e696d6775722e636f6d2f5371537361387a2e706e67)  
+- Pour **Chemin du fichier JSON**, laissez **vide** et appuyez sur Enter   
 
-- Appuyer sur Enter  
-
-![](https://camo.githubusercontent.com/8310627d8274f7303adef9054d550c6e52ffd9be/68747470733a2f2f692e696d6775722e636f6d2f50366f33634e7a2e706e67)  
-
-- Pour **ID du dossier racine**, laissez **vide** et appuyez sur Enter  
-
-![](https://camo.githubusercontent.com/e45bc87329056928f1082c82068170de9e192261/68747470733a2f2f692e696d6775722e636f6d2f4264736236424d2e706e67)  
-
-- Pour **Chemin du fichier JSON**, laissez **vide** et appuyez sur Enter  
-
-![](https://camo.githubusercontent.com/6c8a886b12baefb7402a9c0809f27fda366c501a/68747470733a2f2f692e696d6775722e636f6d2f656158756d4e4a2e706e67)  
-
-- Pour **Edit advanced config**, taper n appuyer sur Enter  
-
-![](https://camo.githubusercontent.com/bd5710eb5e1f820fef07f5dc8fbc682dd314601c/68747470733a2f2f692e696d6775722e636f6d2f6b78483678314e2e706e67)  
+- Pour **Edit advanced config**, taper n appuyer sur Enter    
 
 - Pour **Utiliser la configuration automatique?**, Tapez **y** puis appuyer sur Enter  
 
