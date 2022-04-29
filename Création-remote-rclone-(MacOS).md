@@ -64,6 +64,10 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 ### taper **y** puis entrer pour valider la création du remote
 
+
+***
+
+
 ## Création du remote crypt
 
 - Taper **n** for **New remote** puis Enter 
