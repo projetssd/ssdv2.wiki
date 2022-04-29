@@ -1,6 +1,6 @@
 ## Création des remotes pour utiliser le stockage Google sur votre serveur.  
 
-> ce guide est uniquement pour MacOS (autres version : Windows, Linux)  
+> ce guide est uniquement pour MacOS (autres version : [Pour Windows](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Windows)) | [Pour Linux](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-remote-rclone-(Linux)))  
 
 #### pré-requis 👍🏻 
 1. Installation de Homebrew
