@@ -16,7 +16,7 @@
 Une fois les pré requis validé pous pouvez suivre le guide :  
 * [Pas à pas d'installation](https://github.com/projetssd/ssdv2/wiki/pas-%C3%A0-pas)
 
-
+***
 > L'installation peut également ce faire sur un home serveur, guide [ici](https://github.com/projetssd/ssdv2/wiki/Installation-@home)
 ***
 
