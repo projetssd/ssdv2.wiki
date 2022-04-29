@@ -26,11 +26,11 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 ##### Connectez vous à votre serveur en ssh
 
 - depuis votre shell, taper `rclone config` puis Enter
-- Taper **n** for **New remote** puis Enter  
+- Taper **n** for **New remote** puis Enter 
+- Puis pour **name**, taper **teamdrive** par exemple 
 
 <img width="245" alt="remote" src="https://user-images.githubusercontent.com/64525827/165921230-78874568-a36a-4747-b6d8-cc3b2e2ec650.png">
 
-- Pour **name**, Taper **teamdrive** par exemple  
 
 - Pour **Type of storage**, taper le **chiffre** correspondant à **Google Drive \ (drive)** 
    
@@ -50,7 +50,7 @@ Rendez vous sur la page de [Homebrew](https://brew.sh/index_fr) pour copier/coll
 
 <img width="1081" alt="autoconfig" src="https://user-images.githubusercontent.com/64525827/165916281-69016e9d-835f-4032-8323-4fe2817ed34f.png">
 
-- Copier la ligne **http://127.0.0.1:53682/auth?state=0vK_dA1aQDIOIryBIIGYaw** et coller dans votre session privée.  
+- Copier la ligne **http://127.0.0.1:53682/auth?state=0vK_dA1aQDIOIryBIIGYaw** et coller dans votre **session privée**.  
 
 ![Quickstart](https://user-images.githubusercontent.com/64525827/165916532-55dbf3f8-b23b-442c-a440-32fab590bf8f.png)
 
