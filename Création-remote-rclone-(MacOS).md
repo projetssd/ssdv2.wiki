@@ -5,7 +5,7 @@
 * Installation de Brew
 * Installation de rclone
 * Création d'un projet API Google drive (disponible [ici](https://github.com/projetssd/ssdv2/wiki/Cr%C3%A9ation-API-Google))
-* Un navigateur en session privé connecté sur votre compte Google (celui avec le projet API Google)
+* Un navigateur en session privée connecté sur votre compte Google (celui avec le projet API Google)
 
 #### Une fois tout les éléments réunis vous pouvez commencer:
 
