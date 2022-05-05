@@ -4,44 +4,82 @@
 
 | Applications Seedbox                                                      | Autres Applications     |
 |---------------------------------------------------------------------------|-------------------------|
-| [Authelia](../wiki/Authelia)                                                   | Bookstack               |
-| Bazar                                                                     | Bitwarden               |
-| Deluge                                                                    | Calibre                 |
-| Emby                                                                      | Calibreweb              |
-| Heimdall                                                                  | Chevereto               |
-| Jackett                                                                   | Cloudcmd                |
-| Jdownloader                                                               | Code                    |
-| Jellyfin                                                                  | Dozzle                  |
-| Lidarr                                                                    | Duplicati               |
-|                                                                           | Filebrowser             |
-| Medusa                                                                    | [Filerun](../wiki/Filerun)                 |
-| Netdata                                                                   | Firefox                 |
-| [Nextcloud](../wiki/Nextcloud)                                                 | Jitsi                   |
-| NZBHydra                                                                  | Kitana                  |
-| [Ombi](../wiki/Ombi)                                                           | Komga                   |
-| [Organizr](../wiki/Organizr)                                                   | Logarr                  |
-| [Plex](Plex)                                                              | Mattermost              |
-| Portainer                                                                 | Mediawiki               |
-| [Radarr](../wiki/Sonarr---Radarr)                                              | Mellow                  |
-| Readarr                                                                   | Minecraft               |
-| [Rflood](../wiki/rflood)                                                                 |                |
-| Rtorrentvpn                                                               | Mkvtoolnix              |
-| [Rutorrent](../wiki/Rutorrent)                                                 | Monitorr                |
-| Sabnzbd                                                                   | Ntopng                  |
-| Sensorr                                                                   | Nowshowing              |
-| [Sonarr](../wiki/Sonarr---Radarr)                                              | Openvpn                 |
-| Tautulli                                                                  | Piwigo                  |
-| Transmission                                                              | Pydio                   |
-| Sickchill                                                                 | Pyload                  |
-|                                                                           | Seafile                 |
-|                                                                           | Subsonic                |
-|                                                                           | Synclounge              |
-|                                                                           | Syncthing               |
-|                                                                           | Ubooquity               |
-|                                                                           | Varken                  |
-|                                                                           | Wetty                   |
-|                                                                           | Wordpress               |
-|                                                                           | Gitlab                  |
-|                                                                           | [Vikunja](../wiki/Vikunja)   |
-|                                                                           | [watchtower](../wiki/watchtower)   |
-|                                                                           | [yourls](../wiki/yourls)   |
+|Authelia|Autoindex|
+|Bazarr|Baikal|
+|Davos|Bookstack|
+|Deluge|Bitwarden|
+|Emby|Calibre|
+|Heimdall|Calibreweb|
+|Jackett|Cadvisor|
+|JackettVPN|Cops|
+|Jdownloader|Chevereto|
+|Jellyfin|Cloudcmd|
+|Lidarr|Codif|
+|Mango|Cypht|
+|Medusa|Deemixrr|
+|Navidrome|Dozzle|
+|Nextcloud|Deemixrr|
+|NZBHydra|Digikam|
+|Ombi|Duplicati|
+|Organizr|Filebot|
+|Overseerr|Filebrowser|
+|Petio|Filerun|
+|Plex|Firefox|
+|Portainer|Firefoxsyncserver|
+|Prowlarr|Freshrss|
+|Qbittorrent|Gitlab|
+|Qflood|Gitea|
+|Radarr|Glftpd|
+|Radarr4k|Gotify|
+|Readarr|Grocy|
+|Rflood|Guacamole|
+|Rtorrentvpn|handbrake|
+|Rutorrent|Jfago|
+|Rutorrentcm|Jitsi|
+|Sabnzbd|Kitana|
+|Sensorr|Kresus|
+|Sonarr|Kuma|
+|Tautulli|Komga|
+|Transmissionvpn|Logarr|
+|Transmission|Mattermost|
+|Sickchill|Mediawiki|
+|Sickgear|Mellow|
+||Metube|
+||Minecraft|
+||Mkvtoolnix|
+||MonicaHQ|
+||Monitorr|
+||N8nio|
+||Netdata|
+||Ntopng|
+||Nocodb|
+||Nowshowing|
+||Openvpn|
+||Pastebin|
+||Picapport|
+||Piwigo|
+||Plausible|
+||Pureftpd|
+||Pyload|
+||Radarr4k|
+||rutorrent_2|
+||rutorrent_3|
+||rutorrent_4|
+||Seafile|
+||Scrutiny|
+||Sonarr4k|
+||Speedtest|
+||Subsonic|
+||Synclounge|
+||Syncthing|
+||Ubooquity|
+||Varken|
+||Vikunja|
+||webdav|
+||Wetty|
+||Wordpress|
+||Wikijs|
+||WireGuard|
+||Xteve|
+||Yacht|
+||Yourls|
