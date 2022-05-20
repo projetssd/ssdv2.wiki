@@ -29,15 +29,15 @@ sudo apt install -y git
 ```
 ### Clonage du script :
 ```
-sudo git clone https://github.com/projetssd/ssdv2.git /opt/seedbox-compose
+sudo git clone https://github.com/projetssd/ssdv2.git /home/${USER}/seedbox-compose
 ```
 ### Changement des droits
 ```
-sudo chown -R ${USER}: /opt/seedbox-compose
+sudo chown -R ${USER}: /home/${USER}/seedbox-compose
 ```
 Pour lancer le script :
 ```
-cd /opt/seedbox-compose && ./seedbox.sh
+cd /home/${USER}/seedbox-compose && ./seedbox.sh
 ```
 
 ### Vous aurez ce message : 
