@@ -141,7 +141,7 @@ Dans un premier temps je vous conseille de conserver les sous-domaines par défa
 
 ### Désormais vous pouvez lancer le menu en faisant 
 ```
-cd /opt/seedbox-compose && ./seedbox.sh
+cd /home/${USER}/seedbox-compose && ./seedbox.sh
 ```
 
 ### Première chose à faire l'installation de cloudplow et Plex_Autoscan
