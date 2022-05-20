@@ -49,7 +49,7 @@ Il a été ajouté, mais vous devez vous déconnecter/reconnecter pour que la su
 ```
 Alors déconnexion puis Reconnexion et on continue avec la même commande
 ```
-cd /opt/seedbox-compose && ./seedbox.sh
+cd /home/${USER}/seedbox-compose && ./seedbox.sh
 ```
 
 ### INFORMATIONS UTILISATEURS
