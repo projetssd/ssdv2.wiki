@@ -29,28 +29,6 @@ Il faut utiliser la ligne ci-dessous comme base de lien vers Jackett
 > http://jackett:9117/api/v2.0/indexers/nametracker/results/torznab/
 
 
-## Ajouter Plex_AutoScan pour informer Plex
-
-
-![Radarr - Webhook - Plex_autoscan](https://user-images.githubusercontent.com/64525827/105706535-f4bc5c80-5f11-11eb-8d59-f750bb7cba7f.png)
-
-Voici un exemple d'URL pour le Webhook :
-```
-http://gateway_traefik_proxy:port/SERVER_PASS
-``` 
-> Par défaut gateway_traefik_proxy est 172.18.0.1   
-vous pouvez le vérifier avec la commande suivante puis chercher au début la ligne Gateway 
-`````
-docker inspect traefik_proxy
-`````
-A remplacer par les informations qui sont dans un fichier JSON, pour le voir:
-```
-cat /home/pseudo/scripts/plex_autoscan/config/config.json
-```
-
-> Vous aurez besoin de ces deux informations: 
-![config json - plex_autoscan](https://user-images.githubusercontent.com/64525827/105707614-8082b880-5f13-11eb-8dd0-4e62c61c9cbc.png)
-
 ## Import manuel
 
 Vous avez téléchargez du contenu avant de le mettre en surveillance dans *arr ou vous avez une erreur à l'importation.  
