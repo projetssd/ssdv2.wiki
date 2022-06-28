@@ -32,7 +32,6 @@
 * [Rclone](https://github.com/projetssd/ssdv2/wiki/Rclone)
 * [Service Account](https://github.com/projetssd/ssdv2/wiki/Service-Account)
 * [Cloudplow](https://github.com/projetssd/ssdv2/wiki/Cloudplow)
-* [Plex Autoscan](https://github.com/projetssd/ssdv2/wiki/Plex-Autoscan)
 * [Plex Dupefinder](https://github.com/projetssd/ssdv2/wiki/Plex-Dupefinder)
 * [Traktarr](https://github.com/projetssd/ssdv2/wiki/Traktarr)
 * [Filebot](https://github.com/projetssd/ssdv2/wiki/Filebot)
