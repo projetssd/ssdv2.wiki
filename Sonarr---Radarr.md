@@ -28,6 +28,12 @@ Ci dessous vous trouverez les réglage prope au script SSD
 Il faut utiliser la ligne ci-dessous comme base de lien vers Jackett
 > http://jackett:9117/api/v2.0/indexers/nametracker/results/torznab/
 
+## Ajouter autoscan pour informer Plex de l'ajout de fichier
+
+> rendez vous dans le menu seedbox et faites le choix suivants : 2 - 4 - 2) Autoscan (Nouvelle version de Plex_autoscan)
+
+Il n'y a pas de réglage à effectuer, c'est une vérification temps réel des modifications de fichier.  
+Une fois le nouveau fichier détecté il est mis en attente pendant 5 min puis Plex est alerté.
 
 ## Import manuel
 
