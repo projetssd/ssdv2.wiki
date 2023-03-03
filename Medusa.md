@@ -20,7 +20,7 @@ Exemple pour qbittorrent :
 
 ![](https://i.postimg.cc/vBtHn563/Config-Episode-Search-Medusa.png)
 
-Pour rutorrent, l'url est https://rutorrent:8080/rutorrent/plugins/httprpc/action.php
+Pour rutorrent, l'url est http://rutorrent:8080/plugins/httprpc/action.php
 
 N'oubliez pas de cliquer sur "test" en bas de page et de sauvegarder votre configuration
 
