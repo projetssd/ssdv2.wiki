@@ -4,7 +4,37 @@
 
 lancer rclone config depuis votre ordinateur
 
-### Ajout du remote dropbox dans le rclone.config du serveur :
+### Ajout du remote dropbox dans le rclone.config du serveur : (ça doit ressembler à ce qui est ci-dessous)
+
+```jsx
+[dropbox]
+type = dropbox
+token = {"access_token":"sl.BgNdT0uK1-fq","token_type":"bearer","refresh_token":"sN4vbcqQXsclGm6","expiry":"2023-06-1302:00"}
+
+[dropbox_crypt]
+type = crypt
+filename_encoding = base32768
+suffix = none
+remote = dropbox:Medias
+password = ******************
+password2 = ******************
+
+[teamdrive]
+type = drive
+client_id = ******************-8h5ontent.com
+client_secret = ******************
+scope = drive
+token = {"access_token":"ya29.a0AW0169","token_type":"Bearer","refresh_token":"1//03ECegslU4M","expiry":"202302:00"}
+team_drive = ******************
+root_folder_id = 
+
+[teamdrive_crypt]
+type = crypt
+remote = teamdrive:Medias
+filename_encryption = standard
+password = ******************
+password2 = ******************
+```
 
 ### Ajout du service rclone-dropbox et ajout du point de montage dans Mergerfs :
 
@@ -95,3 +125,5 @@ docker restart sonarr radarr plex ""et tout ceux qui utilises les données Media
 ```jsx
 rclone move -Pv teamdrive_crypt: dropbox_crypt: --fast-list --max-backlog=2000000 --tpslimit-burst=1 --tpslimit=7 --transfers=7 --use-mmap --no-update-modtime --max-transfer 9T --cutoff-mode=soft --delete-empty-src-dirs --bwlimit 120M --drive-stop-on-download-limit --log-file="/mnt/cache/logs/rclone_sync_gdrive_dropbox_crypt.log"
 ```
+
+### Il faut également modifier cloudplow ou crop pour indiquer le nom du remote correspondant à Dropbox
