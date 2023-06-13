@@ -120,7 +120,7 @@ remplacer start par status pour confirmer que tout fonctionne correctement, vous
 docker restart sonarr radarr plex ""et tout ceux qui utilises les données Medias""
 ```
 
-### Commande de migration des données :
+### Commande de migration des données (à faire depuis un VPS):
 
 ```jsx
 rclone move -Pv teamdrive_crypt: dropbox_crypt: --fast-list --max-backlog=2000000 --tpslimit-burst=1 --tpslimit=7 --transfers=7 --use-mmap --no-update-modtime --max-transfer 9T --cutoff-mode=soft --delete-empty-src-dirs --bwlimit 120M --drive-stop-on-download-limit --log-file="/mnt/cache/logs/rclone_sync_gdrive_dropbox_crypt.log"
