@@ -81,6 +81,8 @@ service mergerfs stop
 nano /etc/systemd/system/mergerfs.service
 ```
 
+Remplacer USER par le votre
+
 ```jsx
 [Unit]
 Description=gmedia mergerfs mount
