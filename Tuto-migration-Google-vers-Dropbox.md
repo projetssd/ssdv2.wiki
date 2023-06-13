@@ -1,5 +1,3 @@
-# Tuto migration Google vers Dropbox
-
 ### Création du remote Dropbox :
 
 lancer rclone config depuis votre ordinateur
