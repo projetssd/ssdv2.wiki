@@ -2,7 +2,7 @@
 
 ### Création du remote Dropbox :
 
-lancer rclone config depuis votre ordinateur, faire le 
+lancer rclone config depuis votre ordinateur
 
 ### Ajout du remote dropbox dans le rclone.config du serveur :
 
