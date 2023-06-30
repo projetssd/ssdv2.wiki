@@ -1,6 +1,13 @@
+# Tuto migration Google vers Dropbox
+
+## Dropbox :
+
+Vous devez ajouter un dossier nommé “Medias” à la racine de Dropbox
+
 ### Création du remote Dropbox :
 
-lancer rclone config depuis votre ordinateur afin de créer un nouveau remote avec votre token dropbox
+- création de dropbox non crypté : ne pas rentrer d'id ni de password pour générer le token
+- création de dropbox crypté : penser à voir dans les options pour 3 (Encode using base32768) voir l’exemple plus bas
 
 ### Ajout du remote dropbox dans le rclone.config du serveur : (ça doit ressembler à ce qui est ci-dessous)
 
@@ -40,12 +47,12 @@ password2 = ******************
 nano /etc/systemd/system/rclone-dropbox.service
 ```
 
-Remplacer USER par le votre, vous devez également vérifier gid et uid
+Remplacer USER par le votre, vous devez également vérifier $gid et $uid
 
 ```jsx
 [Unit]
 Description=Dropbox (rclone-cache)
-AssertPathIsDirectory=/mnt/dropbox
+AssertPathIsDirectory=/mnt/rclone
 After=network-online.target
 
 [Service]
@@ -57,11 +64,15 @@ ExecStart=/usr/bin/rclone mount -vv \
   --allow-other --gid 1000 --uid 1000 \
   --allow-non-empty \
   --vfs-cache-mode full \
-  --vfs-cache-max-size 600G \
+  --vfs-cache-max-size 500G \
+  --vfs-fast-fingerprint \
+  --vfs-write-back 1h \
+  --vfs-cache-max-age 9999h \
+  --tpslimit 12 \
   --cache-dir=/home/USER/.config/rclone/cache \
   dropbox_crypt: \
-  /mnt/dropbox/
-ExecStop=/bin/fusermount -uz /mnt/dropbox
+  /mnt/rclone/
+ExecStop=/bin/fusermount -uz /mnt/rclone
 Restart=always
 RestartSec=5
 
@@ -122,8 +133,12 @@ docker restart sonarr radarr plex ""et tout ceux qui utilises les données Media
 
 ### Commande de migration des données (à faire depuis un VPS):
 
+attention à vérifier si à la racine de google vous avez oui ou non un dossier correspondant à votre pseudo — rclone lsd teamdrive_crypt:
+
+je vous conseil de faire dossier par dossier 
+
 ```jsx
-rclone move -Pv teamdrive_crypt: dropbox_crypt: --max-backlog=2000000 --tpslimit-burst=1 --tpslimit=7 --transfers=7 --use-mmap --no-update-modtime --cutoff-mode=soft --delete-empty-src-dirs --bwlimit 106M --drive-stop-on-download-limit --log-file="/mnt/cache/logs/rclone_sync_gdrive_dropbox_crypt.log"
+rclone move -Pv teamdrive_crypt:kesurof/Films4K dropbox_crypt:Films4K --fast-list --max-backlog=2000000 --dropbox-batch-size 70 --dropbox-batch-mode async --dropbox-batch-timeout 20s --tpslimit-burst=1 --tpslimit=10 --transfers=8 --use-mmap --no-update-modtime --dropbox-chunk-size=64M --progress -v --max-transfer 9T --cutoff-mode=soft --drive-stop-on-download-limit
 ```
 
 ### Il faut également modifier cloudplow ou crop pour indiquer le nom du remote correspondant à Dropbox
