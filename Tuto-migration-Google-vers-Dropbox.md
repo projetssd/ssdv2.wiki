@@ -1,5 +1,12 @@
 # Tuto migration Google vers Dropbox
 
+## Mise à jour de Rclone, il faut au minimum la version 1.58
+
+- `rclone version` pour connaitre votre version actuelle
+- `rclone selfupdate` pour mettre à jour vers la dernière version dispo
+
+> à partir de 1.58, il faut installer fuse3 `sudo apt install fuse3`
+
 ## Dropbox :
 
 Vous devez ajouter un dossier nommé “Medias” à la racine de Dropbox
