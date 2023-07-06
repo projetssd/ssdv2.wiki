@@ -140,7 +140,7 @@ docker restart sonarr radarr plex ""et tout ceux qui utilises les données Media
 
 ### Commande de migration des données (à faire depuis un VPS):
 
-attention à vérifier si à la racine de google vous avez oui ou non un dossier correspondant à votre pseudo — rclone lsd teamdrive_crypt:
+attention à vérifier si à la racine de google vous avez oui ou non un dossier correspondant à votre pseudo — `rclone lsd teamdrive_crypt:`
 
 je vous conseil de faire dossier par dossier 
 
@@ -148,4 +148,7 @@ je vous conseil de faire dossier par dossier
 rclone move -Pv teamdrive_crypt:kesurof/Films4K dropbox_crypt:Films4K --fast-list --max-backlog=2000000 --dropbox-batch-size 70 --dropbox-batch-mode async --dropbox-batch-timeout 20s --tpslimit-burst=1 --tpslimit=10 --transfers=8 --use-mmap --no-update-modtime --dropbox-chunk-size=64M --progress -v --max-transfer 9T --cutoff-mode=soft --drive-stop-on-download-limit
 ```
 
-### Il faut également modifier cloudplow ou crop pour indiquer le nom du remote correspondant à Dropbox
+### Il faut également modifier cloudplow ou crop pour indiquer le nom du remote correspondant à Dropbox ainsi que le script de backup
+
+- `/usr/local/bin/backup` il faut remplacer teamdrive_crypt par dropbox_crypt
+- `/usr/local/bin/restore` il faut remplacer teamdrive_crypt par dropbox_crypt
