@@ -1,5 +1,12 @@
 # Tuto migration Google vers Dropbox
 
+***
+
+> Attention cela concerne ma propre migration, il peut y avoir des divergences pour vous. N'hésitez pas à demander de l'aide sur le discord
+
+***
+
+
 ## Mise à jour de Rclone, il faut au minimum la version 1.58
 
 - `rclone version` pour connaitre votre version actuelle
