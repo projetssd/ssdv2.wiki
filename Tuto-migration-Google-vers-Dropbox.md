@@ -66,7 +66,7 @@ Remplacer $USER, $GROUP, $uid et $gid par vos paramètres.
 ```jsx
 [Unit]
 Description=Dropbox Rclone VFS Mount
-AssertPathIsDirectory=/mnt/dropbox
+AssertPathIsDirectory=/mnt/rclone
 Wants=network-online.target
 After=network-online.target
 
