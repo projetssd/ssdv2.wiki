@@ -67,53 +67,38 @@ Remplacer $USER, $GROUP, $uid et $gid par vos paramètres.
 [Unit]
 Description=Dropbox Rclone VFS Mount
 AssertPathIsDirectory=/mnt/rclone
-Wants=network-online.target
 After=network-online.target
 
 [Service]
 User=$USER
 Group=$GROUP
 Type=notify
-Environment=RCLONE_CONFIG=/home/$USER/.config/rclone/rclone.conf
-TimeoutStopSec=60
-ExecStartPre=/bin/sleep 10
 ExecStart=/usr/bin/rclone mount \
+  --config=/home/$USER/.config/rclone/rclone.conf \
+  --uid=$uid --gid=$gid \
+  --umask=002 \
   --allow-other -v \
   --async-read=true \
   --allow-non-empty \
-  --buffer-size=32M \
-  --poll-interval=15s \
+  --buffer-size=256M \
   --size-only \
-# change for your media user/group 
-  --uid=$uid--gid=$gid\
-  --umask=002 \
-  --rc \
-  --rc-no-auth \
-  --rc-addr=localhost:5729 \
   --dir-cache-time=5000h \
   --log-systemd \
   --user-agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.131 Safari/537.36' \
   --cache-dir=/home/$USER/.config/rclone/cache \
   --use-mmap \
   --vfs-read-ahead=128M \
-  --vfs-read-chunk-size=32M \
+  --vfs-read-chunk-size=256M \
   --vfs-read-chunk-size-limit=2G \
+  --vfs-fast-fingerprint \
   --vfs-cache-max-age=504h \
   --vfs-cache-mode=full \
   --vfs-cache-poll-interval=30s \
   --vfs-cache-max-size=250G \
-  --disable-http2 \
-  --tpslimit 12 \
-  --tpslimit-burst 0 \
-# limit bw to 50 Mib/s 
-  --bwlimit-file 50M \
   dropbox_crypt: /mnt/rclone/
-ExecStartPost=/usr/bin/rclone rc vfs/refresh recursive=true --url http://localhost:5729 _async=true
 ExecStop=/bin/fusermount -uz /mnt/rclone
 Restart=on-abort
-RestartSec=5
-StartLimitInterval=60s
-StartLimitBurst=3
+RestartSec
 StandardOutput=append:/home/$USER/logs/svc_dbox-rclone-mnt.log
 
 [Install]
