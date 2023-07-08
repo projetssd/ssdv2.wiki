@@ -12,7 +12,7 @@
 - `rclone version` pour connaitre votre version actuelle
 - `rclone selfupdate` pour mettre à jour vers la dernière version dispo
 
-> à partir de 1.62.2, il faut installer fuse3 `sudo apt install fuse3`
+> à partir de 1.62.2, il faut installer fuse3 `sudo apt install fuse3` et par conséquent être en Ubuntu 20.04
 
 ## Dropbox :
 
