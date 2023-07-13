@@ -57,11 +57,17 @@ password2 = ******************
 
 ### Ajout du service rclone-dropbox et ajout du point de montage dans Mergerfs :
 
-```jsx
+- Création du point de montage pour dropbox :
+```zsh
+mkdir /mnt/dropbox
+```
+- Création du service : `rclone-dropbox.service`
+```zsh
 nano /etc/systemd/system/rclone-dropbox.service
 ```
 
-Remplacer $USER, $GROUP, $uid et $gid par vos paramètres.
+> **Warning**
+> Remplacer `$USER`, `$GROUP`, `$UID` et `$GID` par vos paramètres.
 
 ```jsx
 [Unit]
@@ -98,56 +104,85 @@ ExecStart=/usr/bin/rclone mount \
   dropbox_crypt: /mnt/rclone/
 ExecStop=/bin/fusermount -uz /mnt/rclone
 Restart=on-abort
-RestartSec
-StandardOutput=append:/home/$USER/logs/svc_dbox-rclone-mnt.log
+RestartSec=5
 
 [Install]
 WantedBy=default.target
 ```
 
-enregistrer le fichier.
+- enregistrer le fichier. `ctrl+X`
 
-On modifie maintenant mergerfs
+## On modifie maintenant mergerfs
 
 ```jsx
-service mergerfs stop
+systemctl --system stop mergerfs.service
 ```
-
+- On édite `mergerfs.service`
 ```jsx
 nano /etc/systemd/system/mergerfs.service
 ```
 
-Remplacer USER par le votre
+> **Warning**
+> Remplacer $USER par le votre
 
 ```jsx
 [Unit]
 Description=gmedia mergerfs mount
-Requires=rclone.service
-After=rclone.service
+Requires=rclone.service rclone-dropbox.service
+After=rclone.service rclone-dropbox.service
 
 [Service]
 Type=forking
-ExecStart=/usr/bin/mergerfs /home/USER/local=RW:/mnt/rclone/USER=NC:/mnt/dropbox=NC /home/USER/Medias -o rw,use_ino,allow_other,func.getattr=newest,category.action=all,category.create=ff,cache.files=auto-full
-ExecStop=/bin/fusermount -u /home/USER/Medias
+ExecStart=/usr/bin/mergerfs /home/$USER/local=RW:/mnt/rclone/$USER=NC:/mnt/dropbox=NC /home/$USER/Medias -o rw,use_ino,allow_other,func.getattr=newest,category.action=all,category.create=ff,cache.files=auto-full
+ExecStop=/bin/fusermount -u /home/$USER/Medias
 KillMode=process
 Restart=on-failure
 
 [Install]
 WantedBy=multi-user.target
 ```
-
+- Rechargement des service : 
 ```jsx
 sudo systemctl daemon-reload
 ```
-
+- Démarage du montage dropbox :
 ```jsx
 service rclone-dropbox start
 ```
 
+- A ce stade on vérifie que le service et fonctionel :
+```zsh
+ls -lsha /mnt/dropbox
+```
+
+> **Note**
+> Vérifiez que tout vos fichiers de dropbox sont bien visible
+
+> **Warning**
+> 
+> Si ce n'est pas le cas, on s'arette la et on debug : 
+>
+> - On regarde déja se qu'il se passe dans le log systemd :
+> 
+> Sa peut étre une simple faute de frappe ou de cc : 
+> `sudo systemctl --system status rclone-dropbox.service` 
+> 
+> - Si il n'y a pas assez de détail vous pouvez nous demander de l'aide sur le discord:
+> 
+> `journalctl -u rclone-dropbox.service`
+>
+> - Fournir le log complet
+
+- Activation du service au boot
+```zsh
+sudo systemctl --system enable rclone-dropbox.service
+```
+- Démarage de mergerfs
 ```jsx
 service mergerfs start
 ```
 
+> **Note**
 remplacer start par status pour confirmer que tout fonctionne correctement, vous pouvez également vérifier dans le /mnt/rclone et /mnt/dropbox que vous avez vos fichiers
 
 ### il faut ensuite relancer certain container
