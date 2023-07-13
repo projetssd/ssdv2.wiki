@@ -127,7 +127,7 @@ After=rclone.service
 
 [Service]
 Type=forking
-ExecStart=/usr/bin/mergerfs /home/USER/local=RW:/mnt/rclone/USER=NC:/mnt/dropbox=NC /home/USER/Medias -o rw,use_ino,allow_other,func.getattr=newest,category.action=all,category.cre>
+ExecStart=/usr/bin/mergerfs /home/USER/local=RW:/mnt/rclone/USER=NC:/mnt/dropbox=NC /home/USER/Medias -o rw,use_ino,allow_other,func.getattr=newest,category.action=all,category.create=ff,cache.files=auto-full
 ExecStop=/bin/fusermount -u /home/USER/Medias
 KillMode=process
 Restart=on-failure
