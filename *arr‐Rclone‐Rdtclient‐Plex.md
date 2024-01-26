@@ -1,4 +1,6 @@
 
+![Selection_797](https://github.com/projetssd/ssdv2/assets/7422124/8d22ed66-eddc-4c7c-a886-3e24482576d9)
+
 ![Selection_797](https://github.com/projetssd/ssdv2/assets/7422124/081eaea8-493a-46a0-8473-92c190915c15)
 Garder à l’esprit qu’aucun des torrents téléchargés par qbitttorrent ne seront pas physiquement sur votre serveur, tout est stocké sur les serveurs de Realdebrid. En clair vous n’avez pas besoin d’espace de stockage hormis celui nécessaire pour installer le script ainsi que les applications.
 
@@ -19,6 +21,9 @@ Configurer Rdtclient exactement comme mentionner sur les images ci dessous
 ![Untitled(2)](https://github.com/projetssd/ssdv2/assets/7422124/97e599c1-01d7-44f0-b562-7650f356cf4f)
 
 ![Selection_801](https://github.com/projetssd/ssdv2/assets/7422124/0548afb6-77bc-40a1-83df-8bd17afa0be3)
+
+![Selection_797](https://github.com/projetssd/ssdv2/assets/7422124/b474109f-4b22-475f-8ad0-b8bdeda8c624)
+
 
 
 
