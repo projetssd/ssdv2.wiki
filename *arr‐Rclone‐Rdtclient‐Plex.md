@@ -16,5 +16,8 @@ Configurer Rdtclient exactement comme mentionner sur les images ci dessous
 
 ![Untitled(2)](https://github.com/projetssd/ssdv2/assets/7422124/97e599c1-01d7-44f0-b562-7650f356cf4f)
 
+![Selection_801](https://github.com/projetssd/ssdv2/assets/7422124/0548afb6-77bc-40a1-83df-8bd17afa0be3)
+
+
 
 
